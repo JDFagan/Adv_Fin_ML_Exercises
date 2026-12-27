@@ -162,7 +162,7 @@ tblib==1.3.2
 terminado==0.8.1
 testpath==0.3.1
 Theano==1.0.2+2.gc449c86.dirty
-thrift==0.11.0
+thrift==0.24.0
 timeutils==0.3.2
 toolz==0.9.0
 tornado==5.0.2
