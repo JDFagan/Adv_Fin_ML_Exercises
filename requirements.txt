@@ -125,7 +125,7 @@ Pygments==2.3.1
 pygpu==0.7.6
 PyJWT==2.4.0
 pymc3==3.6
-pyOpenSSL==19.0.0
+pyOpenSSL==26.0.0
 pyparsing==2.3.1
 PySocks==1.6.8
 pystan==2.18.1.0
