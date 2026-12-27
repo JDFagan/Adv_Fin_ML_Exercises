@@ -133,7 +133,7 @@ PyStore==0.1.5
 pytest==3.7.4
 pytest-runner==4.2
 python-dateutil==2.7.3
-python-dotenv==0.10.1
+python-dotenv==1.2.2
 python-snappy==0.5.3
 pytz==2018.9
 PyYAML==3.13
