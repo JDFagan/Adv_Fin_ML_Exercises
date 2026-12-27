@@ -166,7 +166,7 @@ thrift==0.24.0
 timeutils==0.3.2
 toolz==0.9.0
 tornado==5.0.2
-tqdm==4.28.1
+tqdm==4.66.3
 traitlets==4.3.2
 Twisted==19.7.0
 tzlocal==1.5.1
